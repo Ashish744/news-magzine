@@ -220,7 +220,7 @@
 
       <div class="field-row">
         <label class="remember"><input type="checkbox"> Remember me</label>
-        <a href="#" class="forgot">Forgot password?</a>
+        <a href="404error.html" class="forgot">Forgot password?</a>
       </div>
 
       <button type="submit" class="submit-btn">
@@ -293,10 +293,8 @@
     btn.classList.add('loading');
     status.className = 'status-msg';
     setTimeout(() => {
-      btn.classList.remove('loading');
-      status.textContent = `Welcome back — this is a demo, so no account was actually accessed.`;
-      status.className = 'status-msg show success';
-    }, 1100);
+      window.location.href = 'dashboard.html';
+    }, 900);
   });
 </script>
 </body>

@@ -162,9 +162,19 @@
   /* ============ NEWSLETTER FORM ============ */
   const newsletterForm = document.getElementById('newsletterForm');
   const newsletterNote = document.getElementById('newsletterNote');
+  const newsletterEmail = document.getElementById('newsletterEmail');
+  const newsletterError = document.getElementById('newsletterError');
+  const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
   newsletterForm.addEventListener('submit', (e) => {
     e.preventDefault();
-    const email = document.getElementById('newsletterEmail').value;
+    const email = newsletterEmail.value.trim();
+    if (!emailRegex.test(email)) {
+      newsletterError.textContent = 'Please enter a valid email address, for example ashi@gmail.com';
+      newsletterError.style.opacity = 1;
+      newsletterEmail.focus();
+      return;
+    }
+    newsletterError.textContent = '';
     newsletterNote.style.opacity = 0;
     setTimeout(() => {
       newsletterNote.textContent = `Thanks — confirmation on its way to ${email}.`;

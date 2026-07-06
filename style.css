@@ -166,6 +166,7 @@ body.night .edition-icon { transform: rotate(180deg); }
 .tagline::after { content: '▍'; animation: blink 1s infinite; color: var(--crimson); }
 
 .main-nav { display: flex; gap: 28px; }
+.mobile-nav-logo { display: none; }
 .nav-link { font-family: var(--mono); font-size: .8rem; letter-spacing: .03em; text-transform: uppercase; position: relative; padding-bottom: 4px; }
 .nav-link::after { content: ''; position: absolute; left: 0; bottom: 0; width: 0; height: 2px; background: var(--crimson); transition: width .3s var(--ease); }
 .nav-link:hover::after { width: 100%; }
@@ -383,10 +384,12 @@ body.night .edition-icon { transform: rotate(180deg); }
 }
 .backpage-inner { max-width: var(--max); margin: 0 auto; padding: 40px var(--edge) 0; }
 
-.backpage-masthead { text-align: center; position: relative; padding-bottom: 32px; border-bottom: 1px solid #2A3247; margin-bottom: 32px; }
+.backpage-masthead { text-align: center; position: relative; padding-bottom: 24px; border-bottom: 1px solid #2A3247; margin-bottom: 32px; }
+.backpage-logo { display: inline-flex; align-items: center; justify-content: center; width: 240px; height: 100px; margin: 0 auto 12px; position: relative; }
+.backpage-logo::before { content: ''; position: absolute; inset: 0; background: var(--crimson); -webkit-mask-image: url("logo (1).webp"); -webkit-mask-size: contain; -webkit-mask-repeat: no-repeat; -webkit-mask-position: center; mask-image: url("logo (1).webp"); mask-size: contain; mask-repeat: no-repeat; mask-position: center; border-radius: 12px; }
 .bp-watermark { position: absolute; top: -30px; left: 50%; transform: translateX(-50%); font-family: var(--display); font-size: 9rem; font-weight: 700; color: #ffffff; opacity: .035; pointer-events: none; user-select: none; line-height: 1; }
-.backpage-masthead h2 { font-size: 1.9rem; color: #fff; position: relative; }
-.backpage-masthead p { font-family: var(--mono); font-size: .76rem; color: #7c869c; margin-top: 6px; }
+.backpage-masthead h2 { display: none; }
+.backpage-masthead p { display: none; }
 
 .backpage-clocks { display: flex; justify-content: center; flex-wrap: wrap; gap: 32px; padding-bottom: 32px; border-bottom: 1px solid #2A3247; margin-bottom: 32px; }
 .clock-item { text-align: center; font-family: var(--mono); }
@@ -447,6 +450,23 @@ body.night .edition-icon { transform: rotate(180deg); }
   .newsletter-form { flex-direction: column; gap: 10px; border-bottom: none; }
   .newsletter-form input { border-bottom: 2px solid var(--gold); text-align: center; }
   .mobile-auth-actions { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); }
+  .mobile-nav-logo { display: flex; align-items: center; justify-content: center; width: 180px; height: 80px; margin: 0 auto 22px; position: relative; }
+  .mobile-nav-logo a { display: block; width: 100%; height: 100%; position: relative; }
+  .mobile-nav-logo a::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--crimson);
+    -webkit-mask-image: url("logo (1).webp");
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-image: url("logo (1).webp");
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+  }
+  .mobile-nav-logo img { display: none; }
   .mobile-login { color: var(--crimson); font-weight: 600; padding: 10px 0; text-align: center; }
   .mobile-subscribe { background: var(--crimson); color: #fff; padding: 10px 0; border-radius: 2px; font-weight: 700; text-align: center; }
   .mobile-subscribe:hover { background: var(--crimson-deep); }

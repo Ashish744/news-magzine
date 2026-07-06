@@ -69,6 +69,9 @@
       <p class="tagline" id="tagline"></p>
     </div>
     <nav class="main-nav" id="mainNav">
+      <div class="mobile-nav-logo">
+        <a href="index.html" aria-label="Stackly home"><img src="logo (1).webp" alt="Stackly logo"></a>
+      </div>
       <a href="index.html" class="nav-link current">Home</a>
       <a href="world.html" class="nav-link">World</a>
       <a href="business.html" class="nav-link">Business</a>
@@ -100,7 +103,7 @@
         <div class="byline-name">Elena Marsh</div>
         <div class="byline-meta">World Desk · 6 min read</div>
       </div>
-      <button class="read-btn">Read the dispatch <span>→</span></button>
+      <button class="read-btn"> <a href="404error.html">Read the dispatch </a> <span>→</span></button>
     </div>
   </div>
 
@@ -385,9 +388,12 @@
     <h2>The Morning Line, in your inbox.</h2>
     <p>One dispatch, six desks, every weekday at 6am — free to start, no clutter, unsubscribe in one tap.</p>
     <form class="newsletter-form" id="newsletterForm">
-      <input type="email" placeholder="you@email.com" required id="newsletterEmail">
+      <input type="email" placeholder="you@email.com" required id="newsletterEmail"
+             pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+             title="Enter a valid email address, for example abc@gmail.com">
       <button type="submit">Subscribe <span class="btn-sweep"></span></button>
     </form>
+    <p class="newsletter-error" id="newsletterError" aria-live="polite"></p>
     <p class="newsletter-note" id="newsletterNote">Join 84,200 readers already on the list.</p>
   </div>
 </section>
@@ -399,8 +405,7 @@
 
     <div class="backpage-masthead">
       <span class="bp-watermark">M</span>
-      <h2>The Meridian</h2>
-      <p>Printed at the edge of every time zone. Est. digital-first, 2019.</p>
+      <a href="index.html" class="backpage-logo" aria-label="Stackly home"></a>
     </div>
 
     <div class="backpage-clocks" id="backClocks">
