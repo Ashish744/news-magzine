@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Opinion — The Meridian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <span class="topbar-date" id="topDate">Sunday, July 5</span>
+    <div class="topbar-cities" id="cityTicker">
+      <span>NEW YORK 14°C</span><span>LONDON 9°C</span><span>TOKYO 21°C</span><span>LAGOS 29°C</span><span>SÃO PAULO 18°C</span>
+    </div>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="16" height="16"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><line x1="21" y1="21" x2="16.65" y2="16.65" stroke="currentColor" stroke-width="2"/></svg>
+      </button>
+      <button class="edition-toggle" id="editionToggle">
+        <span class="edition-icon">☾</span><span class="edition-label">Night Edition</span>
+      </button>
+      <a href="login.html" class="topbar-login">Login</a>
+      <a href="404error.html" class="topbar-subscribe">Subscribe</a>
+    </div>
+  </div>
+</div>
+
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-box">
+    <input type="text" placeholder="Search dispatches, desks, authors…" id="searchInput">
+    <button id="searchClose" aria-label="Close search">✕</button>
+  </div>
+  <p class="search-hint">Try “grid” · “opinion” · “culture” · “markets”</p>
+</div>
+
+<div class="ticker">
+  <div class="ticker-tag">LIVE<span class="dot"></span></div>
+  <div class="ticker-track">
+    <div class="ticker-content" id="tickerContent">
+      <span>Central banks signal a slower path on interest rates this quarter</span>
+      <span>Vertical farms now supply produce to twelve major transit hubs</span>
+      <span>Regulators open comment period on cross-border data corridors</span>
+      <span>Coastal cities pilot floating parks to offset rising water tables</span>
+      <span>Small language models outperform larger peers on niche benchmarks</span>
+    </div>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="logo-block">
+      <a href="index.html" class="logo-placeholder" aria-label="The Meridian — home">
+        <img src="logo (1).webp" alt="The Meridian logo" class="logo-image">
+      </a>
+      <p class="tagline" id="tagline"></p>
+    </div>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="world.html" class="nav-link">World</a>
+      <a href="business.html" class="nav-link">Business</a>
+      <a href="technology.html" class="nav-link">Technology</a>
+      <a href="opinion.html" class="nav-link current">Opinion</a>
+      <a href="culture.html" class="nav-link">Culture</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ PAGE HERO ============ -->
+<section class="page-hero reveal">
+  <span class="page-hero-eyebrow">Desk 04</span>
+  <h1>Opinion</h1>
+  <p>Argument, not just analysis — columns from writers who bring a point of view, and a rotating cast of guest voices from outside the newsroom.</p>
+</section>
+
+<!-- ============ FEATURED OP-ED ============ -->
+<article class="featured-story reveal">
+  <div class="card-media card-media--5">
+    <img src="webp3.webp" alt="Opinion featured image" loading="lazy">
+    <span class="media-tag">Opinion · Featured</span>
+  </div>
+  <div class="card-body">
+    <h2>In praise of unglamorous fixes</h2>
+    <p>We keep waiting for one dramatic fix to the grid, the office, the newsroom — when most of the real progress has always come from a hundred unglamorous adjustments made on time. It's a less flattering story, but a truer one.</p>
+    <div class="hero-byline" style="animation:none;opacity:1;">
+      <div class="avatar">NC</div>
+      <div>
+        <div class="byline-name">Nadia Cortes</div>
+        <div class="byline-meta">Contributing Editor · 5 min read</div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- ============ QUOTE CAROUSEL ============ -->
+<section class="section section--dark">
+  <div class="quote-carousel reveal">
+    <button class="q-nav q-prev" id="qPrev" aria-label="Previous">‹</button>
+    <div class="q-track" id="qTrack">
+      <blockquote class="q-slide">
+        <span class="q-mark">“</span>
+        <p>The most radical thing a company can do this decade might simply be staying the size it is.</p>
+        <footer>— Julian Voss, Business Columnist</footer>
+      </blockquote>
+      <blockquote class="q-slide">
+        <span class="q-mark">“</span>
+        <p>Nostalgia isn't a retreat from the present. Increasingly, it's how people are choosing to furnish it.</p>
+        <footer>— Marguerite Okoye, Culture Critic</footer>
+      </blockquote>
+      <blockquote class="q-slide">
+        <span class="q-mark">“</span>
+        <p>A newsroom that never corrects itself in public isn't confident. It's just quiet about being wrong.</p>
+        <footer>— Nadia Cortes, Contributing Editor</footer>
+      </blockquote>
+    </div>
+    <button class="q-nav q-next" id="qNext" aria-label="Next">›</button>
+  </div>
+  <div class="q-dots" id="qDots"></div>
+</section>
+
+<!-- ============ GRID ============ -->
+<div class="page-grid-wrap">
+  <div class="page-grid-head">
+    <h3>More columns</h3>
+    <span>5 columns</span>
+  </div>
+  <div class="card-grid">
+    <article class="card reveal">
+      <div class="card-media card-media--1">
+        <img src="webp4.webp" alt="Opinion story image" loading="lazy">
+        <span class="media-tag">Opinion</span>
+      </div>
+      <div class="card-body">
+        <h3>The case for staying small</h3>
+        <p>Julian Voss argues that the pressure to scale has quietly become the least examined assumption in business.</p>
+        <div class="card-meta">Julian Voss · 6 min read</div>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-media card-media--2">
+        <img src="webp5.webp" alt="Opinion story image" loading="lazy">
+        <span class="media-tag">Opinion</span>
+      </div>
+      <div class="card-body">
+        <h3>Furnishing the present with the past</h3>
+        <p>Marguerite Okoye on why every wave of nostalgia says less about the decade being revived than the one doing the reviving.</p>
+        <div class="card-meta">Marguerite Okoye · 5 min read</div>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-media card-media--3">
+        <img src="webp6.webp" alt="Opinion story image" loading="lazy">
+        <span class="media-tag">Opinion</span>
+      </div>
+      <div class="card-body">
+        <h3>Why local journalism still matters in the age of the algorithm</h3>
+        <p>A guest columnist makes the case that the most defensible news product left is the one no feed can replicate: a reporter who lives on your street.</p>
+        <div class="card-meta">Guest Column · 7 min read</div>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-media card-media--6"><span class="media-tag">Opinion</span></div>
+      <div class="card-body">
+        <h3>The quiet dignity of maintenance work</h3>
+        <p>We celebrate builders and founders. Nadia Cortes asks why we so rarely celebrate the people who keep things running.</p>
+        <div class="card-meta">Nadia Cortes · 5 min read</div>
+      </div>
+    </article>
+    <article class="card reveal">
+      <div class="card-media card-media--7"><span class="media-tag">Opinion</span></div>
+      <div class="card-body">
+        <h3>Letters: readers respond to last week's grid story</h3>
+        <p>Engineers, homeowners, and one retired lineman weigh in on what our power-grid dispatch got right — and what it left out.</p>
+        <div class="card-meta">Letters Desk · 4 min read</div>
+      </div>
+    </article>
+  </div>
+</div>
+
+<section class="newsletter" id="subscribe">
+  <div class="newsletter-inner reveal">
+    <h2>The Morning Line, in your inbox.</h2>
+    <p>One dispatch, six desks, every weekday at 6am — free to start, no clutter, unsubscribe in one tap.</p>
+    <form class="newsletter-form" id="newsletterForm">
+      <input type="email" placeholder="you@email.com" required id="newsletterEmail">
+      <button type="submit">Subscribe <span class="btn-sweep"></span></button>
+    </form>
+    <p class="newsletter-note" id="newsletterNote">Join 84,200 readers already on the list.</p>
+  </div>
+</section>
+
+<footer class="backpage">
+  <div class="backpage-torn"></div>
+  <div class="backpage-inner">
+
+    <div class="backpage-masthead">
+      <span class="bp-watermark">M</span>
+      <h2>The Meridian</h2>
+      <p>Printed at the edge of every time zone. Est. digital-first, 2019.</p>
+    </div>
+
+    <div class="backpage-clocks" id="backClocks">
+      <div class="clock-item"><span class="clock-city">New York</span><span class="clock-time" data-offset="-4">--:--:--</span></div>
+      <div class="clock-item"><span class="clock-city">London</span><span class="clock-time" data-offset="1">--:--:--</span></div>
+      <div class="clock-item"><span class="clock-city">Bengaluru</span><span class="clock-time" data-offset="5.5">--:--:--</span></div>
+      <div class="clock-item"><span class="clock-city">Tokyo</span><span class="clock-time" data-offset="9">--:--:--</span></div>
+      <div class="clock-item"><span class="clock-city">Lagos</span><span class="clock-time" data-offset="1">--:--:--</span></div>
+    </div>
+
+    <div class="backpage-columns">
+      <div class="bp-col">
+        <h5>Sections</h5>
+        <a href="world.html">World</a>
+        <a href="business.html">Business</a>
+        <a href="technology.html">Technology</a>
+        <a href="opinion.html">Opinion</a>
+        <a href="culture.html">Culture</a>
+      </div>
+      <div class="bp-col">
+        <h5>Desks</h5>
+        <a href="404error.html">Science &amp; Climate</a>
+        <a href="404error.html">Markets</a>
+        <a href="404error.html">Investigations</a>
+        <a href="404error.html">Foreign Bureaus</a>
+        <a href="404error.html">Podcasts</a>
+      </div>
+      <div class="bp-col">
+        <h5>About</h5>
+        <a href="404error.html">Our Newsroom</a>
+        <a href="404error.html">Careers</a>
+        <a href="404error.html">Corrections Policy</a>
+        <a href="404error.html">Advertise</a>
+        <a href="404error.html">Contact</a>
+      </div>
+      <div class="bp-col bp-col--stamps">
+        <h5>Follow the Desk</h5>
+        <div class="stamps">
+          <a href="404error.html" class="stamp" aria-label="X / Twitter">𝕏</a>
+          <a href="404error.html" class="stamp" aria-label="Instagram">IG</a>
+          <a href="404error.html" class="stamp" aria-label="LinkedIn">in</a>
+          <a href="404error.html" class="stamp" aria-label="RSS">RSS</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="backpage-bottom">
+      <p>© <span id="year"></span> The Meridian Publishing Co. All rights reserved.</p>
+      <div class="bp-legal">
+        <a href="404error.html">Privacy</a>
+        <a href="404error.html">Terms</a>
+        <a href="404error.html">Cookies</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
