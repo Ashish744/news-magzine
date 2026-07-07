@@ -352,6 +352,9 @@
       btn.classList.remove('loading');
       status.textContent = 'Account created — this is a demo, so nothing was actually saved.';
       status.className = 'status-msg show success';
+      setTimeout(() => {
+        window.location.href = 'login.html';
+      }, 800);
     }, 1100);
   });
 </script>

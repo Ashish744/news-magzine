@@ -169,16 +169,25 @@
     e.preventDefault();
     const email = newsletterEmail.value.trim();
     if (!emailRegex.test(email)) {
-      newsletterError.textContent = 'Please enter a valid email address, for example ashi@gmail.com';
-      newsletterError.style.opacity = 1;
+      if (newsletterError) {
+        newsletterError.textContent = 'Please enter a valid email address, for example ashi@gmail.com';
+        newsletterError.style.opacity = 1;
+      }
       newsletterEmail.focus();
       return;
     }
-    newsletterError.textContent = '';
-    newsletterNote.style.opacity = 0;
+    if (newsletterError) {
+      newsletterError.textContent = '';
+      newsletterError.style.opacity = 0;
+    }
+    if (newsletterNote) {
+      newsletterNote.style.opacity = 0;
+    }
     setTimeout(() => {
-      newsletterNote.textContent = `Thanks — confirmation on its way to ${email}.`;
-      newsletterNote.style.opacity = 1;
+      if (newsletterNote) {
+        newsletterNote.textContent = `Thanks — confirmation on its way to ${email}.`;
+        newsletterNote.style.opacity = 1;
+      }
       newsletterForm.reset();
     }, 250);
   });
